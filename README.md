@@ -6,8 +6,7 @@
 🏢 <sup>1</sup> Huazhong University of Science and Technology,  (<sup>:email:</sup>) corresponding author.
 </div>
 
-For our paper PASSION accepted by ACM MM-2024 Oral, please refer to  [OpenReview](https://openreview.net/forum?id=jttrL7wHLC) or [ACM Digital Library](https://dl.acm.org/doi/abs/10.1145/3664647.3681543) and this extension version HGA is used for submission.
-The extension version HGA is based on PASSION:
+For our paper PASSION accepted by ACM MM-2024 Oral, please refer to  [OpenReview](https://openreview.net/forum?id=jttrL7wHLC) or [ACM Digital Library](https://dl.acm.org/doi/abs/10.1145/3664647.3681543) and this extension version [HGA](https://doi.org/10.1109/TMI.2026.3667605) is based on PASSION:
 1. provide both 2D and 3D training code for MyoPS, MSSEG and BraTS datasets;
 2. rethink the uni-modal and multi-modal combination wise co-learning problem; 
 3. combine conflict-free meta learning with our preference-aware self-distillation;
@@ -175,7 +174,15 @@ If you find PASSION or HGA is useful in your research or applications, welcome t
   author={Junjie Shi and Caozhi Shang and Zhaobin Sun and Li Yu and Xin Yang and Zengqiang Yan},
   booktitle={Proceedings of the 32nd ACM International Conference on Multimedia},
   pages={456--465},
-  year={2024}
+  year={2024},
+  doi={10.1145/3664647.3681543}
+}
+@article{shi2026hga,
+  title={Addressing Imbalanced Modal Incompleteness in Realistic Multi-Modal Medical Image Segmentation via Hierarchical Gradient Alignment}, 
+  author={Junjie Shi and Zhaobin Sun and Li Yu and Xin Yang and Zengqiang Yan},
+  journal={IEEE Transactions on Medical Imaging}, 
+  year={2026},
+  doi={10.1109/TMI.2026.3667605}
 }
 ```
 
